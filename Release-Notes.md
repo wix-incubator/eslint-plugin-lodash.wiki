@@ -46,12 +46,13 @@ This configuration is best for these cases:
 - Using Lodash as a global (e.g. a `<script>` tag)
 - Using AMD syntax to load Lodash, e.g. with RequireJS (the plugin does not support importing single Lodash methods in AMD)
 - When using the full Lodash build (and using chaining)
+
 #### The `pragma` setting
 In version 1, `pragma` signified the Lodash object and defaulted to `_` when none was specified. In version 2, the `pragma` setting can still be set as a "hint". In these cases, the rules will try to use the pragma to identify method calls first, and if that fails, will try to see if lodash or its methods were defined in the code.
 
 ### Breaking Changes
 There have been several changes to rules and configurations:
-- Node v.10 is no longer supported.
+- Node `v0.10` is no longer supported.
 - The rule `prefer-lodash-method`'s configuration for exceptions was changed. beforehand, there were three different ways to announce exceptions with confusing names, and now there are two: `ignoreMethods` to ignore specific methods, and `ignoreObjects` to ignore specific objects. Both receive arrays of strings, which can be regular expressions.
 e.g.:
 ```json
